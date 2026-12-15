@@ -28,7 +28,8 @@ To transform raw e-commerce sales data into meaningful business insights through
 
 ## 🖥️ Dashboard Preview
 
-![E-Commerce Sales Dashboard]()
+![E-Commerce Sales Dashboard](<img width="611" height="347" alt="ecommerce_sales_dashboard" src="https://github.com/user-attachments/assets/1b79a689-84f0-40cb-85ba-d87a37f6038b" />
+)
 
 ## 👩‍💻 Author
 
